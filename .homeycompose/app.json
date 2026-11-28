@@ -1,6 +1,6 @@
 {
   "id": "be.charlesarnaud.stroohm",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": ">=12.3.0",
   "sdk": 3,
   "platforms": [
@@ -15,11 +15,11 @@
   },
   "brandColor": "#0E9F7E",
   "description": {
-    "en": "Track your home EV charging and the refund from your employer via STROOHM",
-    "fr": "Suivez votre recharge à domicile et le remboursement de votre employeur via STROOHM",
-    "nl": "Volg je thuisladen en de terugbetaling van je werkgever via STROOHM",
-    "de": "Verfolgen Sie das Laden Ihres E-Autos zu Hause und die Rückerstattung Ihres Arbeitgebers über STROOHM",
-    "it": "Monitora la ricarica a casa della tua auto elettrica e il rimborso del datore di lavoro tramite STROOHM"
+    "en": "Your home-charging refund, down to the cent",
+    "fr": "Votre remboursement de recharge à domicile, au centime près",
+    "nl": "Je terugbetaling voor thuisladen, tot op de cent",
+    "de": "Ihre Erstattung fürs Laden zu Hause, auf den Cent genau",
+    "it": "Il rimborso della tua ricarica a casa, al centesimo"
   },
   "category": [
     "energy"

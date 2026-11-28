@@ -1,6 +1,6 @@
 {
   "name": "be.charlesarnaud.stroohm",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Homey app: home-charging reimbursement tracking for STROOHM / Monta",
   "scripts": {

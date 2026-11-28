@@ -1,0 +1,16 @@
+{
+  "1.0.0": {
+    "en": "First release: home charging and employer refund from STROOHM (Monta), gain/loss with your own tariff (fixed or day/night), public charging and home share, history before Monta, Flows, CSV report and dashboard widget.",
+    "fr": "Première version : recharge à domicile et remboursement employeur STROOHM (Monta), gain/perte selon votre tarif (fixe ou jour/nuit), recharges publiques et part maison, historique d'avant Monta, Flows, rapport CSV et widget.",
+    "nl": "Eerste versie: thuisladen en terugbetaling door je werkgever via STROOHM (Monta), winst/verlies volgens je tarief (vast of dag/nacht), openbaar laden en aandeel thuis, historiek vóór Monta, Flows, CSV-rapport en widget.",
+    "de": "Erste Version: Laden zu Hause und Rückerstattung des Arbeitgebers über STROOHM (Monta), Gewinn/Verlust mit Ihrem Tarif (fest oder Tag/Nacht), öffentliches Laden und Anteil zu Hause, Verlauf vor Monta, Flows, CSV-Bericht und Widget.",
+    "it": "Prima versione: ricarica a casa e rimborso del datore di lavoro tramite STROOHM (Monta), guadagno/perdita con la tua tariffa (fissa o giorno/notte), ricariche pubbliche e quota a casa, storico prima di Monta, Flow, report CSV e widget."
+  },
+  "1.0.1": {
+    "en": "Store presentation updated: new driver icon and image, simpler widget preview, shorter description.",
+    "fr": "Présentation du store revue : nouvelle icône et image d'appareil, aperçu du widget simplifié, description plus courte.",
+    "nl": "Storepresentatie bijgewerkt: nieuw apparaaticoon en -afbeelding, eenvoudiger widgetvoorbeeld, kortere beschrijving.",
+    "de": "Store-Darstellung überarbeitet: neues Gerätesymbol und -bild, vereinfachte Widget-Vorschau, kürzere Beschreibung.",
+    "it": "Presentazione nello store aggiornata: nuova icona e immagine del dispositivo, anteprima del widget semplificata, descrizione più breve."
+  }
+}
