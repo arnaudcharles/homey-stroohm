@@ -1,0 +1,16 @@
+# Allowlist: only what the app needs at runtime goes into the package sent to Athom.
+# Everything else at the root stays out, new files and folders included.
+/*
+!/app.json
+!/app.js
+!/api.js
+!/package.json
+!/LICENSE
+!/README.txt
+!/README.*.txt
+!/assets
+!/drivers
+!/lib
+!/locales
+!/settings
+!/widgets

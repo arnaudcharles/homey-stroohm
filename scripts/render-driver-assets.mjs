@@ -1,4 +1,4 @@
-// Renders the driver icon (drivers/driver/assets/icon.svg) and driver images (small/large/xlarge).
+// Renders the driver icon (drivers/driver/assets/icon.svg). The driver images are not made here.
 // Driver = the user's home wall charger, so it gets its own picture (store guideline 1.4.3 / 1.6):
 // never the app icon. Icon: line-and-shape drawing, transparent, fills only (Homey recolors it).
 // Usage: RESVG_FROM=<path to a package.json next to node_modules/@resvg/resvg-js> node scripts/render-driver-assets.mjs
@@ -49,31 +49,8 @@ const icon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
 `;
 writeFileSync(join(dir, 'icon.svg'), icon);
 
-// --- Image (white background, the device in colour) ----------------------------------------------
-const C = { teal: '#0E9F7E', tealDark: '#0A7A61', deep: '#0B2A3A', mint: '#5EE6B8', wall: '#F2F5F4', floor: '#E4EAE8', amber: '#FFB547' };
-const cab = thickArc(560, 760, 140, 34, 90, 180);
-const image = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
-  <rect width="1000" height="1000" fill="#FFFFFF"/>
-  <ellipse cx="520" cy="930" rx="380" ry="28" fill="${C.floor}"/>
-  <path d="M 640 120 L 740 170 L 740 640 L 640 700 Z" fill="${C.tealDark}"/>
-  <path d="${rr(200, 40, 440, 720, 80)}" fill="${C.teal}"/>
-  <path d="${rr(250, 110, 340, 190, 36)}" fill="${C.deep}"/>
-  <path d="${BOLT(420, 140, 6.5)}" fill="${C.mint}"/>
-  <path d="${ring(420, 540, 98, 62)}" fill="${C.deep}" fill-rule="evenodd"/>
-  <circle cx="420" cy="540" r="62" fill="#FFFFFF" fill-opacity="0.18"/>
-  <circle cx="392" cy="528" r="15" fill="${C.deep}"/><circle cx="448" cy="528" r="15" fill="${C.deep}"/>
-  <circle cx="420" cy="572" r="11" fill="${C.deep}"/>
-  <path d="${cab.arc}" fill="${C.deep}"/>
-  <circle cx="${cab.caps[1][0]}" cy="${cab.caps[1][1]}" r="17" fill="${C.deep}"/>
-  <rect x="560" y="883" width="250" height="34" fill="${C.deep}"/>
-  <path d="${rr(790, 840, 120, 120, 26)}" fill="${C.deep}"/>
-  <circle cx="850" cy="900" r="30" fill="${C.amber}"/>
-</svg>`;
-for (const [name, size] of [['small', 75], ['large', 500], ['xlarge', 1000]]) {
-  writeFileSync(join(dir, 'images', `${name}.png`), new Resvg(image, { fitTo: { mode: 'width', value: size } }).render().asPng());
-}
 // Preview of the icon on the brand colour (as Homey shows it), for visual checks only.
 const preview = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120"><rect width="120" height="120" rx="24" fill="#0E9F7E"/>`
   + `<g transform="translate(20 20) scale(0.8)">${icon.replace(/<\/?svg[^>]*>/g, '').replaceAll(ink, '#FFFFFF')}</g></svg>`;
 if (process.env.PREVIEW_OUT) writeFileSync(process.env.PREVIEW_OUT, new Resvg(preview, { fitTo: { mode: 'width', value: 360 } }).render().asPng());
-console.log('driver icon + images written');
+console.log('driver icon written');

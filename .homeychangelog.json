@@ -12,5 +12,12 @@
     "nl": "Storepresentatie bijgewerkt: nieuw apparaaticoon en -afbeelding, eenvoudiger widgetvoorbeeld, kortere beschrijving.",
     "de": "Store-Darstellung überarbeitet: neues Gerätesymbol und -bild, vereinfachte Widget-Vorschau, kürzere Beschreibung.",
     "it": "Presentazione nello store aggiornata: nuova icona e immagine del dispositivo, anteprima del widget semplificata, descrizione più breve."
+  },
+  "1.0.2": {
+    "en": "New app and device pictures, lighter app package.",
+    "fr": "Nouvelles images de l'app et de l'appareil, paquet de l'app allégé.",
+    "nl": "Nieuwe afbeeldingen voor de app en het apparaat, lichter app-pakket.",
+    "de": "Neue Bilder für App und Gerät, schlankeres App-Paket.",
+    "it": "Nuove immagini per l'app e il dispositivo, pacchetto dell'app più leggero."
   }
 }
